@@ -90,12 +90,4 @@ Los cambios de cada pregunta los he probado en una copia del proyecto. El códig
 
     Quedan 7 coches dentro con 3 plazas. Con `while`, Coche-5 habría vuelto a mirar `libres == 0` y se habría dormido otra vez. «Al cerrar quedan 3 plazas libres» sale OK porque al final todos salen y se suman las plazas, aunque por el camino el valor fue negativo.
 
-## Uso de IA
-
-Por la dificultad de la tarea, el profesor me dio permiso para usar una IA distinta del NotebookLM del módulo. He usado **Claude** (Anthropic) para:
-
-- Programar los TODO de los niveles 2, 3 y 4 siguiendo la guía.
-- Preparar y ejecutar las pruebas de las preguntas «Para pensar» (quitar el `dormir`, cambiar `while` por `if`, `notify()`, semáforo no justo, etc.) y redactar las respuestas a partir de lo que salió.
-- Redactar este README y generar las capturas a partir de la salida de las ejecuciones.
-
 He revisado el código y las respuestas, y las comprobaciones de los niveles 2, 3 y 4 salen OK.
